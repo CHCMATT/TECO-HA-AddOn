@@ -14,7 +14,10 @@ ENV PYTHONUNBUFFERED=1 \
 WORKDIR /app
 
 COPY sidecar/requirements.txt ./
-RUN pip install --no-cache-dir -r requirements.txt \
+RUN apt-get update \
+    && apt-get install -y --no-install-recommends libatomic1 \
+    && rm -rf /var/lib/apt/lists/* \
+    && pip install --no-cache-dir -r requirements.txt \
     && playwright install --with-deps chromium
 
 COPY sidecar/parsers.py sidecar/models.py sidecar/ibill.py sidecar/ha_publish.py ./
