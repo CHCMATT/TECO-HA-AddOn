@@ -1,6 +1,6 @@
-name: TECO Billing
+name: TECO Billing (Patched)
 version: "1.1.1"
-slug: teco_billing
+slug: teco_billing_patched
 description: >-
   Pulls Tampa Electric (TECO) billing, usage, cost and service-period data into
   Home Assistant — feeds the Energy Dashboard (daily kWh + cost), creates sensors,
@@ -20,7 +20,7 @@ homeassistant_api: true
 ingress: true
 ingress_port: 8089
 panel_icon: mdi:transmission-tower-export
-panel_title: TECO Billing
+panel_title: TECO Billing (Patched)
 
 # --- optional external API port -------------------------------------------- #
 # The add-on pushes data into HA itself, so this isn't needed for normal use.
