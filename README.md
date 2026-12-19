@@ -1,8 +1,8 @@
 # TECO ↔ Home Assistant
 
-[![Validate](https://github.com/jjarboe01/TECO-HA-AddOn/actions/workflows/validate.yml/badge.svg)](https://github.com/jjarboe01/TECO-HA-AddOn/actions/workflows/validate.yml)
+[![Validate](https://github.com/CHCMATT/TECO-HA-AddOn/actions/workflows/validate.yml/badge.svg)](https://github.com/CHCMATT/TECO-HA-AddOn/actions/workflows/validate.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Add repository to my Home Assistant](https://my.home-assistant.io/badges/supervisor_add_addon_repository.svg)](https://my.home-assistant.io/redirect/supervisor_add_addon_repository/?repository_url=https%3A%2F%2Fgithub.com%2Fjjarboe01%2FTECO-HA-AddOn)
+[![Add repository to my Home Assistant](https://my.home-assistant.io/badges/supervisor_add_addon_repository.svg)](https://my.home-assistant.io/redirect/supervisor_add_addon_repository/?repository_url=https%3A%2F%2Fgithub.com%2FCHCMATT%2FTECO-HA-AddOn)
 
 A **Home Assistant add-on** that brings **Tampa Electric (TECO)** billing, usage,
 cost, and service-period data into Home Assistant — the **Energy Dashboard** at
