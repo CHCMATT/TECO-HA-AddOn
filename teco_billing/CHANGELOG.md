@@ -1,4 +1,8 @@
 # Changelog
+
+## 1.1.5
+- **Fix: sidebar panel name (removing "patched")
+
 ## 1.1.4
 - **Fix: broken build, update main app name and versions numbers, fix issue with panel title being incorrect**
 
