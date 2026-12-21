@@ -1,4 +1,6 @@
 # Changelog
+## 1.1.4
+- **Fix: broken build, update main app name and versions numbers, fix issue with panel title being incorrect**
 
 ## 1.1.1
 - **Fix: daily usage (and the $/kWh chart) now update when a new bill posts.** TECO can
